@@ -1,0 +1,11 @@
+{
+    "pdf_name": "L21-340.pdf",
+    "pages": 13,
+    "chunks": 15,
+    "chunk_size": 1000,
+    "chunk_overlap": 200,
+    "embedding_model": "models/gemini-embedding-001",
+    "llm_model": "gemini-2.5-flash",
+    "vector_db": "FAISS",
+    "created_at": "20-07-2026 20:43:57"
+}

@@ -1,0 +1,290 @@
+/* ================================
+   Google Font
+================================ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ================================
+   Global
+================================ */
+
+html, body, [class*="css"]{
+    font-family: 'Poppins', sans-serif;
+}
+
+.stApp{
+    background:#F5F7FB;
+}
+
+/* Hide Streamlit Menu & Footer */
+
+#MainMenu{
+    visibility:hidden;
+}
+
+footer{
+    visibility:hidden;
+}
+
+header{
+    visibility:hidden;
+}
+
+/* ================================
+Sidebar
+================================ */
+
+section[data-testid="stSidebar"]{
+
+    background:#1E293B;
+    border-right:none;
+}
+
+section[data-testid="stSidebar"] *{
+
+    color:white !important;
+}
+
+section[data-testid="stSidebar"] .stButton button{
+
+    background:#2563EB;
+    color:white;
+    border:none;
+}
+
+/* ================================
+Title
+================================ */
+
+.main-title{
+
+    text-align:center;
+    font-size:42px;
+    font-weight:700;
+    color:#2563EB;
+}
+
+.sub-title{
+
+    text-align:center;
+    color:#64748B;
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+/* ================================
+Cards
+================================ */
+
+.card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 20px 35px rgba(0,0,0,.12);
+
+}
+
+/* ================================
+Buttons
+================================ */
+
+.stButton>button{
+
+    width:100%;
+
+    height:52px;
+
+    border-radius:12px;
+
+    background:#2563EB;
+
+    color:white;
+
+    border:none;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.stButton>button:hover{
+
+    background:#1D4ED8;
+
+    transform:scale(1.02);
+
+}
+
+/* ================================
+Uploader
+================================ */
+
+[data-testid="stFileUploader"]{
+
+    border:3px dashed #2563EB;
+
+    border-radius:18px;
+
+    background:white;
+
+    padding:25px;
+
+}
+
+/* ================================
+Metric Cards
+================================ */
+
+[data-testid="metric-container"]{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:18px;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+
+}
+
+/* ================================
+Text Input
+================================ */
+
+.stTextInput input{
+
+    border-radius:12px;
+
+}
+
+.stChatInput{
+
+    border-radius:15px;
+
+}
+
+/* ================================
+Success
+================================ */
+
+.stSuccess{
+
+    border-radius:15px;
+
+}
+
+/* ================================
+Scrollbar
+================================ */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563EB;
+
+    border-radius:10px;
+
+}
+/* ==========================
+Upload Card
+========================== */
+
+.upload-box{
+
+    border:3px dashed #2563EB;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    background:white;
+
+    text-align:center;
+
+    color:#E2E8F0;
+
+}
+
+/* ==========================
+Info Box
+========================== */
+
+.info-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+}
+
+/* ==========================
+Spinner
+========================== */
+
+.stSpinner{
+
+    color:#2563EB;
+
+}
+
+/* ==========================
+Divider
+========================== */
+
+hr{
+
+    border:1px solid #E2E8F0;
+
+}
+
+* {
+  color: black;
+}
+
+/* ===============================
+Chat
+================================ */
+
+[data-testid="stChatMessage"]{
+
+    border-radius:16px;
+
+    padding:18px;
+
+    margin-bottom:15px;
+
+    background:white;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.stChatInput{
+
+    border-radius:15px;
+
+}
